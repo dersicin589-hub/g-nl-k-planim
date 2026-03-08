@@ -1,0 +1,48 @@
+{
+  "name": "Günlük Planım - Not Defteri ve Planlama Uygulaması",
+  "short_name": "Günlük Planım",
+  "description": "Günlük görevlerini planla, notlarını tut ve ilerlemenizi takip et",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1e293b",
+  "background_color": "#0f172a",
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%231e293b' width='540' height='720'/><text x='270' y='360' dominant-baseline='middle' text-anchor='middle' font-size='200' font-family='Arial'>📔</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml"
+    }
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%233b82f6' width='192' height='192' rx='45'/><text x='96' y='96' dominant-baseline='middle' text-anchor='middle' font-size='120' font-family='Arial'>📔</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%233b82f6' width='512' height='512' rx='100'/><text x='256' y='256' dominant-baseline='middle' text-anchor='middle' font-size='320' font-family='Arial'>📔</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity"],
+  "shortcuts": [
+    {
+      "name": "Yeni Görev Ekle",
+      "short_name": "Görev Ekle",
+      "description": "Hızlı bir şekilde yeni görev ekle",
+      "url": "/index.html?action=add-task",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%233b82f6' width='96' height='96'/><text x='48' y='48' dominant-baseline='middle' text-anchor='middle' font-size='60' font-family='Arial'>➕</text></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}
